@@ -1,0 +1,4 @@
+interface:
+  display_name: "专辑与歌曲深度研究"
+  short_description: "为乐评视频逐曲研究，直接下载并核验油管影音，交付成品与来源清单"
+  default_prompt: "用 $research-album 研究指定专辑，直接下载并核验原曲、官方 MV、演唱会和采访，交付成品与资料清单。"
